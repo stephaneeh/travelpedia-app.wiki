@@ -7,16 +7,20 @@
 >  1. Your current currency
 >  2. Exchange to
 * Output -
-> * the rate
-> * historical data on that currency's exchange rate
+> the rate
+> historical data on that currency's exchange rate
 * secondary API -
-> * idea - look into search countries/any news stories about that country/anything specific about the country
-> * shows map of currency location
-> * images of country/flag
-> * images of money
+> idea - look into search countries/any news stories about that country/anything specific about the country
+> shows map of currency location
+> images of country/flag
+> images of money
 * Client-side history
-> * MVP - minimum viable product (shows recent)
-> * NICE TO HAVE - save favourite searches / history of rates over X months
+> MVP - 
+> > shows recent searches
+> > Show local financial news of countries listed (secondary API)
+> NICE TO HAVE - 
+> > save favourite searches / history of rates over X months
+> > Map view of country
 
 
 
