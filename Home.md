@@ -16,6 +16,7 @@
 > images of money
 * Client-side history
 > MVP - 
+> > 
 > > shows recent searches
 > > Show local financial news of countries listed (secondary API)
 > NICE TO HAVE - 
