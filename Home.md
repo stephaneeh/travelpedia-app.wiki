@@ -19,15 +19,3 @@
 
 
 
-MONDAY GOALS
-* Create repo/project board
-* User stories/cards
-* Page layout/functions
-    * How will the page look
-    * What colors/fields/sections do we want
-    * ie what will the modal do?
-* Basic file structure
-* Schedule for each of us over the project
- 
-TUESDAY GOALS
-* IN CLASS - we can work on the design
