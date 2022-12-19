@@ -10,6 +10,7 @@
 > * the rate
 > * historical data on that currency's exchange rate
 * secondary API -
+> * idea - look into search countries/any news stories about that country/anything specific about the country
 > * shows map of currency location
 > * images of country/flag
 > * images of money
