@@ -15,7 +15,7 @@
 > * images of money
 * Client-side history
 > * MVP - minimum viable product (shows recent)
-> * NICE TO HAVE - save favourite searches
+> * NICE TO HAVE - save favourite searches / history of rates over X months
 
 
 
